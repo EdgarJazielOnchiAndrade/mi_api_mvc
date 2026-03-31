@@ -1,0 +1,7 @@
+node_modules/
+apivue/node_modules/
+apivue/dist/
+.vscode/
+npm-debug.log*
+.DS_Store
+Thumbs.db
